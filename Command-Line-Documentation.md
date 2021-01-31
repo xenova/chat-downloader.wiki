@@ -1,6 +1,6 @@
-## Command Line Documentation
+## Usage
 ```
-usage: chat_replay_downloader [-h] [--start_time START_TIME]
+chat_replay_downloader [-h] [--start_time START_TIME]
                               [--end_time END_TIME]
                               [--message_types MESSAGE_TYPES | --message_groups MESSAGE_GROUPS]
                               [--max_attempts MAX_ATTEMPTS]
