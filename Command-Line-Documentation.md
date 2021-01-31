@@ -87,3 +87,5 @@ Initialisation Arguments:
                         Path of cookies file
 
 ```
+
+## Examples
