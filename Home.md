@@ -1,6 +1,6 @@
-Welcome to the chat-replay-downloader wiki!
+Welcome to the chat-downloader wiki!
 
-* [Command-Line-Usage](https://github.com/xenova/chat-replay-downloader/wiki/Command-Line-Usage)
-* [Python-Documentation](https://github.com/xenova/chat-replay-downloader/wiki/Python-Documentation)
+* [Command-Line-Usage](https://github.com/xenova/chat-downloader/wiki/Command-Line-Usage)
+* [Python-Documentation](https://github.com/xenova/chat-downloader/wiki/Python-Documentation)
 
 [Coming soon]
