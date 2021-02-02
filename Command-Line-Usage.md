@@ -1,6 +1,6 @@
 ## Usage
 ```
-usage: chat_replay_downloader [-h] [--version] [--start_time START_TIME]
+usage: chat_downloader [-h] [--version] [--start_time START_TIME]
                               [--end_time END_TIME]
                               [--message_types MESSAGE_TYPES | --message_groups MESSAGE_GROUPS]
                               [--max_attempts MAX_ATTEMPTS]
