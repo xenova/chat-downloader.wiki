@@ -1,6 +1,6 @@
 ## Usage
 ```
-chat_replay_downloader [-h] [--start_time START_TIME]
+usage: chat_replay_downloader [-h] [--version] [--start_time START_TIME]
                               [--end_time END_TIME]
                               [--message_types MESSAGE_TYPES | --message_groups MESSAGE_GROUPS]
                               [--max_attempts MAX_ATTEMPTS]
@@ -14,7 +14,7 @@ chat_replay_downloader [-h] [--start_time START_TIME]
                               [--buffer_size BUFFER_SIZE] [--output OUTPUT]
                               [--sort_keys] [--indent INDENT] [--overwrite]
                               [--pause_on_debug PAUSE_ON_DEBUG]
-                              [--logging {none,debug,info,warning,error,critical} | --testing | --verbose]
+                              [--logging {none,debug,info,warning,error,critical} | --testing | --verbose | --quiet]
                               [--cookies COOKIES]
                               url
 
@@ -25,6 +25,7 @@ Mandatory Arguments:
 
 General Arguments:
   -h, --help            show this help message and exit
+  --version             show program's version number and exit
 
 Timing Arguments:
   --start_time START_TIME, -s START_TIME
@@ -81,11 +82,11 @@ Debugging/Testing Arguments:
                         Level of logging to display
   --testing             Enable testing mode
   --verbose, -v         Print various debugging information. This is equivalent to setting logging to debug
+  --quiet, -q           Activate quiet mode (hide all output)
 
 Initialisation Arguments:
   --cookies COOKIES, -c COOKIES
                         Path of cookies file
-
 ```
 
 ## Examples
