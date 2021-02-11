@@ -1,6 +1,6 @@
 There are two types of options:
-- Initialization - These options are used when creating a new `ChatDownloader` object. All subsequent `get_chat` method calls using this object will use these options.
-- Program - These options are passed to the object's `get_chat` method. These options are not shared between other calls to `get_chat`.
+1. Initialization - These options are used when creating a new `ChatDownloader` object. All subsequent `get_chat` method calls using this object will use these options.
+2. Program - These options are passed to the object's `get_chat` method. These options are not shared between other calls to `get_chat`.
 
 ---
 
@@ -67,7 +67,6 @@ Different sites have different message groups and types. The following lists pro
 
 <details>
 <summary>Example</summary>
-<br>
 
 - message_group
   - message_type_1
@@ -79,7 +78,6 @@ Different sites have different message groups and types. The following lists pro
 
 <details>
 <summary>YouTube</summary>
-<br>
 
 - messages
   - text_message
@@ -112,7 +110,6 @@ Different sites have different message groups and types. The following lists pro
 
 <details>
 <summary>Twitch</summary>
-<br>
 
 - messages
   - text_message
